@@ -3222,3 +3222,33 @@
 {"t":1797527242,"doel":"login","ok":1,"http":200,"ms":402,"reden":"","run":"50107609536"}
 {"t":1797527242,"doel":"livechat","ok":1,"http":200,"ms":361,"reden":"","run":"50107609536"}
 {"t":1797527243,"doel":"status","ok":1,"http":200,"ms":766,"reden":"","run":"50107609536"}
+{"t":1797527258,"doel":"login","ok":0,"http":0,"ms":10001,"reden":"curl 28 curl: (28) Connection timed out after 10001 milliseconds","run":"50109657150"}
+{"t":1797527268,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527278,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527318,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527328,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527338,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527378,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527388,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527398,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527439,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527449,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527459,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527498,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527508,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527518,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527558,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527568,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527578,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527618,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527628,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527638,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527678,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527688,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527698,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527738,"doel":"login","ok":0,"http":0,"ms":10003,"reden":"curl 28 curl: (28) Connection timed out after 10003 milliseconds","run":"50109657150"}
+{"t":1797527748,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527758,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527798,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527808,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
+{"t":1797527818,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50109657150"}
