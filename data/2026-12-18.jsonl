@@ -2608,3 +2608,33 @@
 {"t":1797602476,"doel":"login","ok":1,"http":200,"ms":468,"reden":"","run":"50309089147"}
 {"t":1797602477,"doel":"livechat","ok":1,"http":200,"ms":357,"reden":"","run":"50309089147"}
 {"t":1797602477,"doel":"status","ok":1,"http":200,"ms":711,"reden":"","run":"50309089147"}
+{"t":1797602501,"doel":"login","ok":0,"http":0,"ms":537,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 538 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602501,"doel":"livechat","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602501,"doel":"status","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602561,"doel":"login","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602562,"doel":"livechat","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 172 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602562,"doel":"status","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602621,"doel":"login","ok":0,"http":0,"ms":172,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 172 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602621,"doel":"livechat","ok":0,"http":0,"ms":172,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 172 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602621,"doel":"status","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602681,"doel":"login","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602681,"doel":"livechat","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602681,"doel":"status","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602741,"doel":"login","ok":0,"http":0,"ms":173,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 173 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602741,"doel":"livechat","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602742,"doel":"status","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 172 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602801,"doel":"login","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602801,"doel":"livechat","ok":0,"http":0,"ms":525,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 525 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602801,"doel":"status","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602861,"doel":"login","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602861,"doel":"livechat","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602861,"doel":"status","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602921,"doel":"login","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602921,"doel":"livechat","ok":0,"http":0,"ms":172,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 172 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602922,"doel":"status","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 172 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602981,"doel":"login","ok":0,"http":0,"ms":173,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 173 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602981,"doel":"livechat","ok":0,"http":0,"ms":171,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797602981,"doel":"status","ok":0,"http":0,"ms":172,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 172 ms: Could not connect to server","run":"50310698611"}
+{"t":1797603041,"doel":"login","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
+{"t":1797603042,"doel":"livechat","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
+{"t":1797603042,"doel":"status","ok":0,"http":0,"ms":179,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 179 ms: Could not connect to server","run":"50310698611"}
