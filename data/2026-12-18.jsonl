@@ -2638,3 +2638,33 @@
 {"t":1797603041,"doel":"login","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 170 ms: Could not connect to server","run":"50310698611"}
 {"t":1797603042,"doel":"livechat","ok":0,"http":0,"ms":170,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 171 ms: Could not connect to server","run":"50310698611"}
 {"t":1797603042,"doel":"status","ok":0,"http":0,"ms":179,"reden":"curl 7 curl: (7) Failed to connect to slimbot.nl port 443 after 179 ms: Could not connect to server","run":"50310698611"}
+{"t":1797603072,"doel":"login","ok":1,"http":200,"ms":1030,"reden":"","run":"50312389720"}
+{"t":1797603073,"doel":"livechat","ok":1,"http":200,"ms":519,"reden":"","run":"50312389720"}
+{"t":1797603073,"doel":"status","ok":1,"http":200,"ms":998,"reden":"","run":"50312389720"}
+{"t":1797603132,"doel":"login","ok":1,"http":200,"ms":700,"reden":"","run":"50312389720"}
+{"t":1797603133,"doel":"livechat","ok":1,"http":200,"ms":517,"reden":"","run":"50312389720"}
+{"t":1797603134,"doel":"status","ok":1,"http":200,"ms":997,"reden":"","run":"50312389720"}
+{"t":1797603192,"doel":"login","ok":1,"http":200,"ms":678,"reden":"","run":"50312389720"}
+{"t":1797603192,"doel":"livechat","ok":1,"http":200,"ms":522,"reden":"","run":"50312389720"}
+{"t":1797603193,"doel":"status","ok":1,"http":200,"ms":1021,"reden":"","run":"50312389720"}
+{"t":1797603252,"doel":"login","ok":1,"http":200,"ms":673,"reden":"","run":"50312389720"}
+{"t":1797603253,"doel":"livechat","ok":1,"http":200,"ms":519,"reden":"","run":"50312389720"}
+{"t":1797603253,"doel":"status","ok":1,"http":200,"ms":1005,"reden":"","run":"50312389720"}
+{"t":1797603312,"doel":"login","ok":1,"http":200,"ms":667,"reden":"","run":"50312389720"}
+{"t":1797603313,"doel":"livechat","ok":1,"http":200,"ms":523,"reden":"","run":"50312389720"}
+{"t":1797603314,"doel":"status","ok":1,"http":200,"ms":1013,"reden":"","run":"50312389720"}
+{"t":1797603372,"doel":"login","ok":1,"http":200,"ms":676,"reden":"","run":"50312389720"}
+{"t":1797603372,"doel":"livechat","ok":1,"http":200,"ms":860,"reden":"","run":"50312389720"}
+{"t":1797603373,"doel":"status","ok":1,"http":200,"ms":1053,"reden":"","run":"50312389720"}
+{"t":1797603432,"doel":"login","ok":1,"http":200,"ms":684,"reden":"","run":"50312389720"}
+{"t":1797603433,"doel":"livechat","ok":1,"http":200,"ms":514,"reden":"","run":"50312389720"}
+{"t":1797603433,"doel":"status","ok":1,"http":200,"ms":1019,"reden":"","run":"50312389720"}
+{"t":1797603492,"doel":"login","ok":1,"http":200,"ms":669,"reden":"","run":"50312389720"}
+{"t":1797603493,"doel":"livechat","ok":1,"http":200,"ms":525,"reden":"","run":"50312389720"}
+{"t":1797603494,"doel":"status","ok":1,"http":200,"ms":1009,"reden":"","run":"50312389720"}
+{"t":1797603552,"doel":"login","ok":1,"http":200,"ms":672,"reden":"","run":"50312389720"}
+{"t":1797603552,"doel":"livechat","ok":1,"http":200,"ms":519,"reden":"","run":"50312389720"}
+{"t":1797603553,"doel":"status","ok":1,"http":200,"ms":1012,"reden":"","run":"50312389720"}
+{"t":1797603612,"doel":"login","ok":1,"http":200,"ms":673,"reden":"","run":"50312389720"}
+{"t":1797603613,"doel":"livechat","ok":1,"http":200,"ms":516,"reden":"","run":"50312389720"}
+{"t":1797603613,"doel":"status","ok":1,"http":200,"ms":999,"reden":"","run":"50312389720"}
