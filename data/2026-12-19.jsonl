@@ -2284,3 +2284,33 @@
 {"t":1797682281,"doel":"login","ok":1,"http":200,"ms":550,"reden":"","run":"50484879367"}
 {"t":1797682282,"doel":"livechat","ok":1,"http":200,"ms":463,"reden":"","run":"50484879367"}
 {"t":1797682282,"doel":"status","ok":1,"http":200,"ms":820,"reden":"","run":"50484879367"}
+{"t":1797682299,"doel":"login","ok":1,"http":200,"ms":681,"reden":"","run":"50485760685"}
+{"t":1797682299,"doel":"livechat","ok":1,"http":200,"ms":406,"reden":"","run":"50485760685"}
+{"t":1797682300,"doel":"status","ok":1,"http":200,"ms":779,"reden":"","run":"50485760685"}
+{"t":1797682359,"doel":"login","ok":1,"http":200,"ms":511,"reden":"","run":"50485760685"}
+{"t":1797682359,"doel":"livechat","ok":1,"http":200,"ms":461,"reden":"","run":"50485760685"}
+{"t":1797682360,"doel":"status","ok":1,"http":200,"ms":771,"reden":"","run":"50485760685"}
+{"t":1797682419,"doel":"login","ok":1,"http":200,"ms":512,"reden":"","run":"50485760685"}
+{"t":1797682419,"doel":"livechat","ok":1,"http":200,"ms":443,"reden":"","run":"50485760685"}
+{"t":1797682420,"doel":"status","ok":1,"http":200,"ms":741,"reden":"","run":"50485760685"}
+{"t":1797682479,"doel":"login","ok":1,"http":200,"ms":499,"reden":"","run":"50485760685"}
+{"t":1797682480,"doel":"livechat","ok":1,"http":200,"ms":450,"reden":"","run":"50485760685"}
+{"t":1797682480,"doel":"status","ok":1,"http":200,"ms":752,"reden":"","run":"50485760685"}
+{"t":1797682539,"doel":"login","ok":1,"http":200,"ms":516,"reden":"","run":"50485760685"}
+{"t":1797682540,"doel":"livechat","ok":1,"http":200,"ms":435,"reden":"","run":"50485760685"}
+{"t":1797682540,"doel":"status","ok":1,"http":200,"ms":756,"reden":"","run":"50485760685"}
+{"t":1797682599,"doel":"login","ok":1,"http":200,"ms":517,"reden":"","run":"50485760685"}
+{"t":1797682599,"doel":"livechat","ok":1,"http":200,"ms":416,"reden":"","run":"50485760685"}
+{"t":1797682600,"doel":"status","ok":1,"http":200,"ms":759,"reden":"","run":"50485760685"}
+{"t":1797682659,"doel":"login","ok":1,"http":200,"ms":529,"reden":"","run":"50485760685"}
+{"t":1797682659,"doel":"livechat","ok":1,"http":200,"ms":462,"reden":"","run":"50485760685"}
+{"t":1797682660,"doel":"status","ok":1,"http":200,"ms":728,"reden":"","run":"50485760685"}
+{"t":1797682719,"doel":"login","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50485760685"}
+{"t":1797682729,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50485760685"}
+{"t":1797682739,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50485760685"}
+{"t":1797682779,"doel":"login","ok":0,"http":0,"ms":10001,"reden":"curl 28 curl: (28) Connection timed out after 10001 milliseconds","run":"50485760685"}
+{"t":1797682790,"doel":"livechat","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50485760685"}
+{"t":1797682800,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50485760685"}
+{"t":1797682839,"doel":"login","ok":1,"http":200,"ms":661,"reden":"","run":"50485760685"}
+{"t":1797682839,"doel":"livechat","ok":1,"http":200,"ms":617,"reden":"","run":"50485760685"}
+{"t":1797682840,"doel":"status","ok":0,"http":0,"ms":10002,"reden":"curl 28 curl: (28) Connection timed out after 10002 milliseconds","run":"50485760685"}
